@@ -1,0 +1,33 @@
+---
+title: BillFlow
+kind: Multi-tenant SaaS
+summary: Several businesses share one billing app, and each sees only its own invoices, payments and reports.
+year: "2026"
+role: Built with a teammate
+stack: React, Node.js, Express, PostgreSQL
+repo: https://github.com/YASHD119/saas-billing
+live: https://saas-billing-two.vercel.app
+flow: Sign in | Find the user's business | Load only its invoices
+order: 1
+draft: false
+---
+
+BillFlow is a billing app for small businesses. A business registers, creates invoices and takes payments through Stripe. Many businesses use the same app and the same database, so the main job is to keep them apart.
+
+## Keeping each business separate
+
+Every invoice stores the id of the business it belongs to. When a request comes in, the server checks the sign-in token, loads the user and takes the business id from that user. It never trusts an id sent by the browser.
+
+<Flow steps="Request with token | Check the token | Load the user | Query with the user's business id" caption="The business id comes from the signed-in user, so changing an invoice id in the address does not open another company's invoice." />
+
+Each invoice query uses both the invoice id and the business id. If they don't match, the invoice is not found.
+
+## My part
+
+I built PDF invoices. The browser creates the file with jsPDF, so the server does not have to generate or store it. The PDF has the client's details, a table of items, and the subtotal, tax and total.
+
+## Other features
+
+- Invoices with several items and a tax rate you choose
+- Excel export of the invoice list
+- A dashboard with charts, made with Recharts

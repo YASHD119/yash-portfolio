@@ -1,0 +1,27 @@
+---
+title: Socialify
+kind: B.Tech project
+summary: A social media app that reads the text inside an image and checks it before the post goes up.
+year: "2025"
+role: College project
+stack: Node.js, Tesseract.js, AWS, Jenkins
+repo: https://github.com/YASHD119/Socialify
+live: ""
+flow: Upload an image | Read the text in it | Allow or block
+order: 2
+draft: false
+---
+
+Socialify is a small social media app with sign-in, a feed and profiles. The interesting part is moderation. A filter that checks only captions misses offensive text placed inside a picture.
+
+## Checking text inside images
+
+The moderation service prepares the image and runs OCR (optical character recognition) on it to get the text. If the result is clear enough to be real words, the text goes through the same check as a normal caption.
+
+That check is a weighted list of word patterns. It is simple and easy to follow, but it has no sense of context, so a harmless sentence with a listed word can be blocked.
+
+<Flow steps="Uploaded image | Clean it up | Read the text | Skip unclear results | Check the words" caption="OCR on a photo with no text often returns random letters. Skipping results with low confidence stops those from being checked as words." />
+
+## Running it as separate services
+
+Sign-in, feed, profile and moderation each get their own Docker image, and a Jenkins pipeline builds them. An AWS Lambda function sends notifications for likes, comments and follows through SNS, Amazon's messaging service.
