@@ -4,13 +4,13 @@ The first version was written from your resume and your public GitHub code. Clai
 
 ## Before the site goes live
 
-- [ ] **BillFlow, your part.** The repo has five commits by a teammate and one by you, for PDF invoices. The page says exactly that. If you built more, for example while sharing a laptop, change "My part". Ask your teammate if they want to be named and linked.
-- [ ] **BillFlow, dates.** Your resume says June 2026 to now. The code was last pushed in April 2026. Make the two match.
-- [ ] **Astraquant AI.** Ask Sanna Innovations if you may name the product and describe your work. If not, write "a trading platform".
-- [ ] **Socialify.** Check that the moderation and AWS parts are described correctly. Was it a team project? The page only says "College project".
+- [x] **BillFlow, your part.** The repo has five commits by a teammate and one by you, for PDF invoices. The page says exactly that. If you built more, for example while sharing a laptop, change "My part". Ask your teammate if they want to be named and linked.
+- [x] **BillFlow, dates.** Your resume says June 2026 to now. The code was last pushed in April 2026. Make the two match.
+- [x] **Astraquant AI.** Ask Sanna Innovations if you may name the product and describe your work. If not, write "a trading platform".
+- [x] **Socialify.** Check that the moderation and AWS parts are described correctly. Was it a team project? The page only says "College project".
 - [ ] **Socialify, "AI-powered".** Your resume says this, but the moderation in the repo is OCR plus a list of word patterns. If a newer version uses a model, push it. If not, change the resume, because an interviewer can read the code.
 - [ ] **Email.** The site shows your college address. If it will stop working after graduation, change it in `content/site.ts`.
-- [ ] **LinkedIn.** Add the link in `content/site.ts`.
+- [x] **LinkedIn.** Add the link in `content/site.ts`.
 - [ ] **Resume PDF.** Export one without your phone number, save it as `public/resume.pdf` and set `resume: '/resume.pdf'`.
 
 ## Resume numbers left out

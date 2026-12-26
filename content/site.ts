@@ -54,7 +54,7 @@ export const site = {
   links: {
     email: 'yash.deshmukh@mitwpu.edu.in',
     github: 'https://github.com/YASHD119',
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/yash-deshmukh-28955029a',
     // Put a PDF without your phone number in public/, then write '/resume.pdf' here.
     resume: '',
   },
